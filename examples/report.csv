@@ -1,0 +1,4 @@
+file,status,merchant,date,currency,items,subtotal,tax_total,discount,total,payment_method,flags
+receipt_1.png,ok,Fresh Basket Grocers,2026-12-14,INR,4,854.00,42.70,0,897.00,UPI,
+receipt_2.png,ok,Chai Point Cafe,2026-12-15,INR,3,435.00,21.76,0,457.00,card,
+receipt_3.png,review,City Pharmacy,2026-12-16,INR,3,245.00,29.40,0,999.00,cash,"TOTAL_MISMATCH: Subtotal 245.00 - discount 0 + tax 29.40 + rounding -0.40 + tip 0 = 274.00, total says 999.00."

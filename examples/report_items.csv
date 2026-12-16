@@ -1,0 +1,11 @@
+file,description,quantity,unit_price,amount,confidence
+receipt_1.png,Milk 1L,2,54.00,108.00,94.7
+receipt_1.png,Bread,,,45.00,95.0
+receipt_1.png,Eggs 12pc,,,89.00,91.4
+receipt_1.png,Basmati Rice 5kg,,,612.00,94.4
+receipt_2.png,Masala Chai,3,40.00,120.00,94.6
+receipt_2.png,Veg Sandwich,2,110.00,220.00,96.0
+receipt_2.png,Brownie,,,95.00,89.1
+receipt_3.png,Paracetamol 500mg,2,32.50,65.00,95.5
+receipt_3.png,Bandage Roll,,,60.00,95.6
+receipt_3.png,Hand Sanitiser,,,120.00,93.7

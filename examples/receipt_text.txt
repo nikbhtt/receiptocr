@@ -1,0 +1,10 @@
+CORNER STORE
+Date: 01-12-2026
+Soap 3 x 40.00                    120.00
+Shampoo                           230.00
+Subtotal                          350.00
+Discount                          -50.00
+CGST 9%                            27.00
+SGST 9%                            27.00
+Grand Total                       354.00
+Paid by card
